@@ -39,46 +39,19 @@ Speculation is enabled by default, but you can change it by passing `speculation
 
 PyNegex uses the original implementation by Chapman with support for German (triggerset by Cotik etal 2016). PyNegEx includes hotfixes for known issues with the original implementation (for more details see [CHANGELOG](CHANGELOG))
 
+
 ## Credits & License
 
 PyNegEx contains code parts that are released in compliance with their original license.
-These code parts are anything originated from original distirbuted negex repo.
+These code parts are anything originated from original distributed negex repo. If you like PyNegEx, free to cite our work:
 
-Furthermore, credits for the other languages support:
+Mohammed Bin Sumait, Aleksandra Gabryszak, Leonhard Hennig, Roland Roller. **Factuality Detection using Machine Translation–a Use Case for German Clinical Text**. In Proceedings of the 19th Conference on Natural Language Processing (KONVENS 2023). 
 
-- German: Viviana Cotik, Roland Roller, Feiyu Xu, Hans Uszkoreit, Klemens Budde, Danilo Schmidt (2016). [Negation Detection in Clinical Reports Written in German](https://aclanthology.org/W16-5113/). In *Proceedings of the Fifth Workshop on Building and Evaluating Resources for Biomedical Text Mining (BioTxtM2016)*, pages 115–124, Osaka, Japan.
+Furthermore, credits for the original NegEx implementation and the German language support:
 
-## Citation
+- **Original NegEx**: Wendy W Chapman, Will Bridewell, Paul Hanbury, Gregory F Cooper, and Bruce G Buchanan. 2001. **A simple algorithm for identifying negated findings and diseases in discharge summaries**. Journal of biomedical informatics, 34(5):301–310.
+- **German**: Viviana Cotik, Roland Roller, Feiyu Xu, Hans Uszkoreit, Klemens Budde and Danilo Schmidt. **Negation Detection in Clinical Reports Written in German**. In Proceedings of the 5th Workshop on Building and Evaluating Resources for Biomedical Text Mining (BioTxtM), Osaka, Japan
 
-PyNegEx was implemented as part of the following work. If you use PyNegEx, please cite:
-
-Mohammed Bin Sumait, Aleksandra Gabryszak, Leonhard Hennig, Roland Roller (2023). [Factuality Detection using Machine Translation – a Use Case for German Clinical Text](https://aclanthology.org/2023.konvens-main.9/). In *Proceedings of the 19th Conference on Natural Language Processing (KONVENS 2023)*, pages 85–92, Ingolstadt, Germany.
-
-```bibtex
-@inproceedings{bin-sumait-etal-2023-factuality,
-    title = "Factuality Detection using Machine Translation {--} a Use Case for {G}erman Clinical Text",
-    author = "Bin Sumait, Mohammed and Gabryszak, Aleksandra and Hennig, Leonhard and Roller, Roland A.",
-    booktitle = "Proceedings of the 19th Conference on Natural Language Processing (KONVENS 2023)",
-    month = sep,
-    year = "2023",
-    address = "Ingolstadt, Germany",
-    publisher = "Association for Computational Linguistics",
-    url = "https://aclanthology.org/2023.konvens-main.9/",
-    pages = "85--92"
-}
-
-@inproceedings{cotik-etal-2016-negation,
-    title = "Negation Detection in Clinical Reports Written in {G}erman",
-    author = "Cotik, Viviana and Roller, Roland and Xu, Feiyu and Uszkoreit, Hans and Budde, Klemens and Schmidt, Danilo",
-    booktitle = "Proceedings of the Fifth Workshop on Building and Evaluating Resources for Biomedical Text Mining ({B}io{T}xt{M}2016)",
-    month = dec,
-    year = "2016",
-    address = "Osaka, Japan",
-    publisher = "The COLING 2016 Organizing Committee",
-    url = "https://aclanthology.org/W16-5113/",
-    pages = "115--124"
-}
-```
 
 ## CONTRIBUTIONS
 
